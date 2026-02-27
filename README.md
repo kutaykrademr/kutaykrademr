@@ -2,9 +2,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Hi%20there,%20I'm%20Kutay!&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Senior%20Full%20Stack%20Engineer%20&descAlignY=55&descAlign=50" />
 
-<br/><br/>
-
-  <h3>🛠️ Architecture & Tech Stack</h3>
+<br/>
 
   <img src="https://skillicons.dev/icons?i=dotnet,cs,elasticsearch,postgres,redis,docker,githubactions,git&theme=dark" alt="Backend & DevOps" />
    <br/>
@@ -12,15 +10,11 @@
   
 <br/><br/>
 
-  <h3>📊 GitHub Analytics</h3>
-
   <p align="center">
      <img src="https://github-readme-streak-stats.herokuapp.com/?user=kutaykrademr&theme=radical&hide_border=true" alt="Streak" />
   </p>
 
   <br/>
-
-  <h3>🤝 Let's Connect</h3>
 
   <p align="center">
     <a href="https://kutaykarademir/" target="_blank">
