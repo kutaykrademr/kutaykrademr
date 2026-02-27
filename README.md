@@ -15,11 +15,6 @@
   <h3>📊 GitHub Analytics</h3>
 
   <p align="center">
-    <a href="https://github.com/kutaykrademr">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=kutaykrademr&theme=radical&hide_border=true&show_icons=true" alt="Kutay's Stats" />
-    </a>
-  </p>
-  <p align="center">
      <img src="https://github-readme-streak-stats.herokuapp.com/?user=kutaykrademr&theme=radical&hide_border=true" alt="Streak" />
   </p>
 
