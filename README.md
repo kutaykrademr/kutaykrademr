@@ -11,12 +11,6 @@
 <br/><br/>
 
   <p align="center">
-     <img src="https://github-readme-streak-stats.herokuapp.com/?user=kutaykrademr&theme=radical&hide_border=true" alt="Streak" />
-  </p>
-
-  <br/>
-
-  <p align="center">
     <a href="https://kutaykarademir/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-20232A?style=for-the-badge&logo=google-chrome&logoColor=white" alt="website"/>
     </a>
